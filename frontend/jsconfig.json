@@ -1,0 +1,7 @@
+{
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["my-chat-app/frontend/src/*"]
+    }
+  }
+}
