@@ -252,7 +252,7 @@ const ChatRoom = ({ roomId }) => {
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Search for a song..."
+                placeholder="Search for your favourite song or videos here..."
                 className="w-full p-3 rounded-xl mb-2 bg-white/10 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-yellow-400"
               />
               <button
